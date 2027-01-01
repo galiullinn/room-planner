@@ -1,6 +1,6 @@
 import { Canvas } from "@react-three/fiber";
 
-import { Grid, useViewMode } from "@/entities/scene";
+import { Grid, RoomMesh, useViewMode } from "@/entities/scene";
 
 import styles from "./PlannerViewport.module.css";
 import { Scene2D } from "./Scene2D";
@@ -17,11 +17,13 @@ export const PlannerViewport = (props: PlannerViewportProps) => {
   return (
     <Canvas
       className={`${styles.viewport} ${className ?? ""}`}
+      shadows
     >
       <ambientLight intensity={0.5} />
-      <directionalLight position={[10, 10, 5]} />
+      <directionalLight position={[10, 10, 5]} castShadow />
 
       {viewMode === "3d" ? <Scene3D /> : <Scene2D />}
+      <RoomMesh />
       <Grid />
     </Canvas>
   );
