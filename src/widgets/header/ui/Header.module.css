@@ -1,0 +1,31 @@
+.header {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  align-items: center;
+  padding-inline: 20px;
+  height: var(--header-height);
+  background-color: var(--element-color);
+}
+
+.logo {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  column-gap: 5px;
+  font-weight: 600;
+  font-size: 18px;
+}
+
+.nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  column-gap: 10px;
+}
+
+.actions {
+  display: flex;
+  justify-content: end;
+  align-items: center;
+  column-gap: 10px;
+}

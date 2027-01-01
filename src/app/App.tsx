@@ -1,10 +1,12 @@
-import LogoIcon from "@/shared/assets/icons/logo.svg?react";
+import { Header } from "@/widgets/header";
+
+import { AppRouter } from "./router/AppRouter";
 
 export const App = () => {
   return (
     <div>
-      <LogoIcon width={20} height={20} />
-      <h1>Room Planner</h1>
+      <Header />
+      <AppRouter />
     </div>
   );
 };
