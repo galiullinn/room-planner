@@ -4,9 +4,11 @@ import { AppRouter } from "./router/AppRouter";
 
 export const App = () => {
   return (
-    <div>
+    <div className="app">
       <Header />
-      <AppRouter />
-    </div>
+      <div className="page-wrapper">
+        <AppRouter />
+      </div>
+    </div>  
   );
 };

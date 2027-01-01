@@ -1,0 +1,5 @@
+.toolbar {
+  background-color: var(--element-color);
+  border-radius: var(--border-radius);
+  padding: 10px;
+}

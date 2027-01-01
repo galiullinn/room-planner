@@ -1,4 +1,63 @@
 .planner {
-  display: flex;
-  flex-direction: column;
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.viewport {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.sidebar {
+  position: absolute;
+  right: var(--element-gap);
+  top: var(--element-gap);
+  bottom: var(--element-gap);
+  width: var(--sidebar-width);
+  transition: width var(--transition-duration);
+}
+
+.toolbar {
+  position: absolute;
+  top: auto;
+  left: var(--element-gap);
+  bottom: var(--element-gap);
+}
+
+.collapsed .sidebar {
+  width: var(--sidebar-width-collapsed);
+}
+
+@media (max-width: 480px) {
+  .sidebar {
+    top: auto;
+    left: var(--element-gap);
+    width: auto;
+    height: var(--sidebar-height-mobile);
+    transition: height var(--transition-duration);
+  }
+
+  .collapsed .sidebar {
+    height: var(--sidebar-height-mobile-collapsed);
+    width: auto;
+  }
+
+  .toolbar {
+    bottom: calc(
+      var(--sidebar-height-mobile) +
+      var(--element-gap) * 2
+    );
+    right: var(--element-gap);
+    transition: bottom var(--transition-duration);
+  }
+
+  .collapsed .toolbar {
+    bottom: calc(
+      var(--sidebar-height-mobile-collapsed) + 
+      var(--element-gap) * 2
+    );
+  }
 }

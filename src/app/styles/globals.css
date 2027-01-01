@@ -38,3 +38,15 @@ h1, h2, h3, h4 {
   font: var(--font-l);
   font-weight: 500;
 }
+
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100dvh;
+}
+
+.page-wrapper {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+}

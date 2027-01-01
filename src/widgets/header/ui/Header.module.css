@@ -2,6 +2,7 @@
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   align-items: center;
+  flex-shrink: 0;
   padding-inline: 20px;
   height: var(--header-height);
   background-color: var(--element-color);
