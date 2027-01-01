@@ -1,0 +1,7 @@
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --background-color: #0f0f0f;
+  --font-color: #f5f5f5;
+  --element-color: #262626;
+}
