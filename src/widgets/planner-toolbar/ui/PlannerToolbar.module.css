@@ -1,4 +1,8 @@
 .toolbar {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  column-gap: 10px;
   background-color: var(--element-color);
   border-radius: var(--border-radius);
   padding: 10px;

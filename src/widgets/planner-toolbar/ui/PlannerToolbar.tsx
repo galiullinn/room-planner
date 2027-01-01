@@ -1,3 +1,6 @@
+import { GridVisibleSwitcher } from "@/features/grid-visible-switcher";
+import { ViewModeSwitcher } from "@/features/view-mode-switcher";
+
 import styles from "./PlannerToolbar.module.css";
 
 interface PlannerToolbarProps {
@@ -9,7 +12,8 @@ export const PlannerToolbar = (props: PlannerToolbarProps) => {
 
   return (
     <div className={`${styles.toolbar} ${className ?? ""}`}>
-      Toolbar
+      <ViewModeSwitcher />
+      <GridVisibleSwitcher />
     </div>
   );
 };
